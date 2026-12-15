@@ -167,7 +167,7 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import Timeline from '/src/views/Timeline.vue';
 import Slider from './views/Slider.vue';
@@ -175,6 +175,13 @@ import SliderVideos from './views/SliderVideos.vue';
 
 const open = ref(false)
 const { locale } = useI18n()
+
+const syncDocumentLanguage = (lang) => {
+  document.documentElement.lang = lang
+  document.documentElement.className = lang
+}
+
+watch(locale, syncDocumentLanguage)
 
 onMounted(() => {
   // Vérifie si c'est Firefox et ajoute une classe au body
@@ -186,7 +193,7 @@ onMounted(() => {
   // Récupère la langue sauvegardée ou utilise 'fr' par défaut
   const savedLang = localStorage.getItem('language') || 'fr'
   locale.value = savedLang
-  document.documentElement.className = savedLang
+  syncDocumentLanguage(savedLang)
 })
 
 function toggleMenu() {
@@ -207,7 +214,6 @@ const scrollToSection = (sectionId) => {
 
 const changeLanguage = (lang) => {
   locale.value = lang
-  document.documentElement.className = lang // Change la classe HTML pour adapter le CSS
   localStorage.setItem('language', lang) // Sauvegarde la langue choisie
 }
 </script>

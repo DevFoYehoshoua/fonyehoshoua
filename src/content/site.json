@@ -1,0 +1,27 @@
+{
+  "association": {
+    "name": "Fon'i Yehôshoa",
+    "orderName": "FON I YEHOSHOA"
+  },
+  "contact": {
+    "phone": "+33756449796",
+    "email": "fonyehoshoa@gmail.com"
+  },
+  "bank": {
+    "bic": "CRLYFRPP",
+    "iban": "FR78 3000 2040 4700 0007 1636 R80"
+  },
+  "paypal": {
+    "business": "fonyehoshoa@gmail.com",
+    "me": "FONIYEHOSHOA"
+  },
+  "socials": {
+    "facebook": "https://www.facebook.com/profile.php?id=61556205771803",
+    "instagram": "https://www.instagram.com/foni_yehoshoa/"
+  },
+  "partners": {
+    "bnr": "https://www.labnr.org/",
+    "objectifCiel": "https://objectifciel.fr/",
+    "mpy": "https://madagascarpouryehoshoua.org/"
+  }
+}
