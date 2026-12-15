@@ -73,7 +73,7 @@
   "messageBancaire1": "Nous procédons actuellement à un changement d'établissement bancaire.",
   "messageBancaire2": "Nos coordonnées (IBAN/BIC) sont en cours de mise à jour. ✔️ Les dons via PayPal restent disponibles et peuvent être utilisés sans interruption.",
   "cheque": "Chèque",
-  "ordreAssociation": "à l'ordre de l'association {{ ordre }}",
+  "ordreAssociation": "à l'ordre de l'association {ordre}",
   "noteMotifDon": "N.B: N'oubliez pas de préciser le motif de votre don (ex : mission, prisonniers...)",
   "contactUs": "Nous contacter",
   "contact_association": "Contact de l'Association",
