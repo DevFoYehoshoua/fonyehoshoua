@@ -1,8 +1,6 @@
 # Site web pour l'association chrétienne Foni'Yehoshoa
 
-## Site disponible [ICI](https://foniyehoshoa.org)
-
----
+## Site disponible >>>[ICI](https://foniyehoshoa.org)<<<
 
 ## Guide pour modifier le site sans être développeur
 
@@ -18,7 +16,7 @@
 | --- | --- |
 | Les informations pratiques (contact, réseaux sociaux, partenaires, etc.) | [`src/content/site.json`](src/content/site.json) |
 | Les textes affichés en français | [`src/locales/fr.json`](src/locales/fr.json) |
-| Les textes affichés en malgache | [`src/locales/mg.json`](src/locales/mg.json) |
+| Les textes affichés en malagasy | [`src/locales/mg.json`](src/locales/mg.json) |
 
 > [!TIP]
 > Pour les images, la mise en page ou l'ajout d'une nouvelle section, demandez l'aide de la personne qui gère le site. Ce guide concerne uniquement les informations et les textes.
