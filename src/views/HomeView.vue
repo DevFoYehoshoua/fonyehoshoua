@@ -79,21 +79,21 @@
           <div
             class="grid grid-cols-3 gap-4 md:gap-24 lg:gap-36 xl:gap-40 w-full md:w-4/5 2xl:w-3/6 mt-8 2xl:mt-24 mx-auto"
           >
-            <a href="https://www.labnr.org/" target="_blank" rel="noopener noreferrer">
+            <a :href="site.partners.bnr" target="_blank" rel="noopener noreferrer">
               <img
                 class="w-full h-auto object-cover aspect-square"
                 alt="Logo bonne nouvelle du royaume"
                 src="/src/assets/photos/logoBNR.jpeg"
               />
             </a>
-            <a href="https://objectifciel.fr/" target="_blank" rel="noopener noreferrer">
+            <a :href="site.partners.objectifCiel" target="_blank" rel="noopener noreferrer">
               <img
                 class="w-full h-auto object-contain aspect-square"
                 alt="Logo objectif ciel"
                 src="/src/assets/photos/obj-ciel-logo.png"
               />
             </a>
-            <a href="https://madagascarpouryehoshoua.org/" target="_blank" rel="noopener noreferrer">
+            <a :href="site.partners.mpy" target="_blank" rel="noopener noreferrer">
               <img
                 class="w-full h-auto object-cover aspect-square"
                 alt="Logo madagascar pour yehoshoa"
@@ -442,7 +442,7 @@
               class="opacity-0 transform translate-y-10 transition-all duration-700 relative flex flex-col items-center lg:justify-self-start lg:col-start-1 lg:row-start-1"
             >
               <a
-                href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+pour+le+siege+de+mpy&amount=0&currency_code=EUR"
+                :href="paypalDonateUrl('Don pour le siege de mpy')"
                 class="rounded-full overflow-hidden w-48 h-48 md:w-80 md:h-80 relative bg-gray-200 group" target="_blank" rel="noopener noreferrer"
               >
                 <img
@@ -468,7 +468,7 @@
               <!-- Bouton Soutenir descendu -->
                 <div class="flex justify-center mt-10">
                   <a
-                    href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+pour+le+siege+de+mpy&amount=0&currency_code=EUR"
+                    :href="paypalDonateUrl('Don pour le siege de mpy')"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="px-6 py-2 bg-blue-600 text-white font-semibold rounded-full shadow hover:bg-blue-700 transition"
@@ -484,7 +484,7 @@
               class="opacity-0 transform translate-y-10 transition-all duration-700 relative flex flex-col items-center lg:justify-self-end lg:col-start-2 lg:row-start-2"
             >
               <a
-                href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+pour+le+Centre+Hospitalier&amount=0&currency_code=EUR"
+                :href="paypalDonateUrl('Don pour le Centre Hospitalier')"
                 class="rounded-full overflow-hidden w-48 h-48 md:w-80 md:h-80 relative bg-gray-200 group" target="_blank" rel="noopener noreferrer"
               >
                 <img
@@ -510,7 +510,7 @@
               <!-- Bouton Soutenir descendu -->
                 <div class="flex justify-center mt-10">
                   <a
-                    href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+pour+le+Centre+Hospitalier&currency_code=EUR"
+                    :href="paypalDonateUrl('Don pour le Centre Hospitalier')"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="px-6 py-2 bg-blue-600 text-white font-semibold rounded-full shadow hover:bg-blue-700 transition"
@@ -526,7 +526,7 @@
               class="opacity-0 transform translate-y-10 transition-all duration-700 relative flex flex-col items-center lg:justify-self-start lg:col-start-1 lg:row-start-3"
             >
               <a
-                href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+pour+la+Cantine+de+Tulear&amount=0&currency_code=EUR"
+                :href="paypalDonateUrl('Don pour la Cantine de Tulear')"
                 class="rounded-full overflow-hidden w-48 h-48 md:w-80 md:h-80 relative bg-gray-200 group" target="_blank" rel="noopener noreferrer"
               >
                 <img
@@ -552,7 +552,7 @@
               <!-- Bouton Soutenir descendu -->
                 <div class="flex justify-center mt-10">
                   <a
-                    href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+pour+la+Cantine+de+Tulear&currency_code=EUR"
+                    :href="paypalDonateUrl('Don pour la Cantine de Tulear')"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="px-6 py-2 bg-blue-600 text-white font-semibold rounded-full shadow hover:bg-blue-700 transition"
@@ -568,7 +568,7 @@
               class="opacity-0 transform translate-y-10 transition-all duration-700 relative flex flex-col items-center lg:justify-self-end lg:col-start-2 lg:row-start-4"
             >
               <a
-                href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+pour+les+prisonniers&amount=0&currency_code=EUR"
+                :href="paypalDonateUrl('Don pour les prisonniers')"
                 class="rounded-full overflow-hidden w-48 h-48 md:w-80 md:h-80 relative bg-gray-200 group" target="_blank" rel="noopener noreferrer"
               >
                 <img
@@ -596,7 +596,7 @@
               <!-- Bouton Soutenir DESCENDU -->
                 <div class="flex justify-center mt-10">
                   <a
-                    href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+pour+les+prisonniers&currency_code=EUR"
+                    :href="paypalDonateUrl('Don pour les prisonniers')"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="px-6 py-2 bg-blue-600 text-white font-semibold rounded-full shadow hover:bg-blue-700 transition"
@@ -611,7 +611,7 @@
               class="opacity-0 transform translate-y-10 transition-all duration-700 relative flex flex-col items-center lg:justify-self-start lg:col-start-1 lg:row-start-5"
             > 
               <a
-                href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+parrainage+projets+acquisitions+de+terrains&amount=0&currency_code=EUR"
+                :href="paypalDonateUrl('Don parrainage projets acquisitions de terrains')"
                 class="rounded-full overflow-hidden w-48 h-48 md:w-80 md:h-80 relative bg-gray-200 group" target="_blank" rel="noopener noreferrer"
               >
                 <img
@@ -642,7 +642,7 @@
               <!-- BOUTON SOUTENIR DESCENDU -->
                 <div class="flex justify-center mt-10">
                   <a 
-                    href="https://www.paypal.com/donate?business=fonyehoshoa@gmail.com&cmd=_donations&item_name=Don+acquisition+terrains&currency_code=EUR"
+                    :href="paypalDonateUrl('Don acquisition terrains')"
                     target="_blank" 
                     rel="noopener noreferrer"
                     class="px-6 py-2 bg-blue-600 text-white font-semibold rounded-full shadow hover:bg-blue-700 transition"
@@ -669,12 +669,12 @@
             </h3>
           </div>
           <div class="mt-2 sm:mt-4 ml-4">
-            <p>{{ $t('compte') }} : Fon'i Yehôshoa</p>
+            <p>{{ $t('compte') }} : {{ site.association.name }}</p>
             <div class="hover:text-blue-700">
               <a
                 class="mt-1"
-                href="https://www.paypal.com/paypalme/FONIYEHOSHOA?v=1&utm_source=unp&utm_medium=email&utm_campaign=RT000481&utm_unptid=8db73e84-b327-11ee-b62a-40a6b72e01ed&ppid=RT000481&cnac=FR&rsta=fr_FR%28fr-FR%29&cust=7V8PETUK6EP3G&unptid=8db73e84-b327-11ee-b62a-40a6b72e01ed&calc=f74051263866b&unp_tpcid=ppme-social-business-profile-created&page=main%3Aemail%3ART000481&pgrp=main%3Aemail&e=cl&mchn=em&s=ci&mail=sys&appVersion=1.226.0&tenant_name=PAYPAL&xt=104038%2C127632"
-                target="_blank" rel="noopener noreferrer" >fonyehoshoa@gmail.com</a
+                :href="paypalMeUrl"
+                target="_blank" rel="noopener noreferrer" >{{ site.contact.email }}</a
               >
             </div>
           </div>
@@ -695,8 +695,8 @@
             </h3>
           </div>
           <div class="mt-2 sm:mt-4 ml-4">
-            <p>BIC : CRLYFRPP</p>
-            <p class="mt-1">IBAN : FR78 3000 2040 4700 0007 1636 R80</p>
+            <p>BIC : {{ site.bank.bic }}</p>
+            <p class="mt-1">IBAN : {{ site.bank.iban }}</p>
           </div>
 
           <div class="flex mt-4 items-center justify-start flex-wrap">
@@ -713,7 +713,7 @@
             <h3 class="font-bold text-lg sm:text-xl xl:text-2xl 2xl:py-4">{{ $t('cheque') }}</h3>
           </div>
           <div class="mt-2 sm:mt-4 ml-4">
-            <p>{{ $t('ordreAssociation') }}</p>
+            <p>{{ $t('ordreAssociation', { ordre: site.association.orderName }) }}</p>
           </div>
         </div>
 
@@ -747,8 +747,8 @@
         <!-- 📞 Numéro de contact de l'association -->
         <div class="bg-indigo-100 p-4 rounded-lg shadow-md mb-6 text-center">
           <p class="text-gray-700 text-lg font-semibold">📞 {{ $t('contact_association') }} :</p>
-          <p class="text-xl font-bold text-indigo-600">+33 7 56 44 97 96</p>
-          <p class="text-xl font-bold text-indigo-600">fonyehoshoa@gmail.com</p>
+          <p class="text-xl font-bold text-indigo-600">{{ formatPhone() }}</p>
+          <p class="text-xl font-bold text-indigo-600">{{ site.contact.email }}</p>
         </div>
 
         <form
@@ -828,8 +828,8 @@
               d="M497.39,361.81l-105.6-48a24,24,0,0,0-28.2,6.91l-42.8,51.4a321.6,321.6,0,0,1-143-143l51.4-42.8a24,24,0,0,0,6.91-28.2l-48-105.6A24.08,24.08,0,0,0,167.39,0H72A24,24,0,0,0,48,24C48,280.77,231.23,464,488,464a24,24,0,0,0,24-24V376A24,24,0,0,0,497.39,361.81Z"
             />
           </svg>
-          <a class="hover:text-red-400 self-center xl:text-2xl" href="tel:+33756449796">
-            +33 7 56 44 97 96
+          <a class="hover:text-red-400 self-center xl:text-2xl" :href="phoneHref()">
+            {{ formatPhone() }}
           </a>
         </div>
 
@@ -845,8 +845,8 @@
               d="M64 112c-8.8 0-16 7.2-16 16l0 22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1l0-22.1c0-8.8-7.2-16-16-16L64 112zM48 212.2L48 384c0 8.8 7.2 16 16 16l384 0c8.8 0 16-7.2 16-16l0-171.8L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64l384 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64L64 448c-35.3 0-64-28.7-64-64L0 128z"
             />
           </svg>
-          <a class="hover:text-red-400 self-center xl:text-2xl" href="mailto:fonyehoshoa@gmail.com" target="_blank" rel="noopener noreferrer">
-            fonyehoshoa@gmail.com
+          <a class="hover:text-red-400 self-center xl:text-2xl" :href="`mailto:${site.contact.email}`" target="_blank" rel="noopener noreferrer">
+            {{ site.contact.email }}
           </a>
         </div>
 
@@ -864,7 +864,7 @@
           </svg>
           <a
             class="self-center hover:text-red-400 xl:text-2xl"
-            href="https://www.facebook.com/profile.php?id=61556205771803" target="_blank" rel="noopener noreferrer">
+            :href="site.socials.facebook" target="_blank" rel="noopener noreferrer">
           >
             Fon’i Yehôshoa
           </a>
@@ -884,7 +884,7 @@
           </svg>
           <a
             class="self-center hover:text-red-400 xl:text-2xl"
-            href="https://www.instagram.com/foni_yehoshoa/"
+            :href="site.socials.instagram"
           target="_blank" rel="noopener noreferrer">
             foni_yehoshoa
           </a>
@@ -897,6 +897,7 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
+import site, { formatPhone, paypalDonateUrl, paypalMeUrl, phoneHref } from '@/content/site'
 
 // Références pour l'animation au scroll
 const yaacov = ref(null)
